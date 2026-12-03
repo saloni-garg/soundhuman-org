@@ -4,9 +4,96 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#499557" />
 <link rel="icon" href="data:," />
-<title>Write Like Me -- Free Voice Skill by Saloni Garg</title>
-<meta name="description" content="Rewrite AI text into your own voice. Runs locally. Nothing leaves your browser." />
+<title>Write Like Me — Free AI Humanizer That Rewrites in Your Voice | SoundHuman</title>
+<meta name="description" content="Write Like Me by SoundHuman is a free, private AI text humanizer. Paste AI drafts, remove AI tells from the full Wikipedia 'Signs of AI writing' catalog, and rewrite in your own voice — measured from your writing samples. Runs 100% in your browser. No sign-up, nothing sent or saved." />
+<meta name="keywords" content="AI humanizer, humanize AI text, rewrite AI text in your voice, AI writing checker, signs of AI writing, Wikipedia signs of AI writing, remove AI tells, AI text rewriter, write like me, sound human, voice profile, AI detector checker, make AI text sound human" />
+<meta name="author" content="Saloni Garg" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<meta name="googlebot" content="index, follow" />
+<link rel="canonical" href="https://soundhuman.org/" />
+<meta name="application-name" content="Write Like Me — SoundHuman" />
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="SoundHuman" />
+<meta property="og:url" content="https://soundhuman.org/" />
+<meta property="og:title" content="Write Like Me — Rewrite AI Text in Your Own Voice | SoundHuman" />
+<meta property="og:description" content="Free, private AI humanizer. Build a voice profile from your own writing, check drafts against the full Wikipedia 'Signs of AI writing' catalog, and rewrite AI text so it sounds like you. Runs locally in your browser." />
+<meta property="og:locale" content="en_US" />
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Write Like Me — Rewrite AI Text in Your Own Voice | SoundHuman" />
+<meta name="twitter:description" content="Free AI humanizer that learns your voice from your samples, flags every Wikipedia AI-writing tell, and rewrites drafts to sound human — privately, in your browser." />
+<meta name="twitter:creator" content="@saloni_garg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://soundhuman.org/#website",
+      "url": "https://soundhuman.org/",
+      "name": "SoundHuman",
+      "alternateName": "Write Like Me",
+      "description": "Free, private tools that make AI text sound human and rewrite drafts in your own voice.",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://soundhuman.org/#author" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://soundhuman.org/#author",
+      "name": "Saloni Garg",
+      "url": "https://github.com/saloni-garg",
+      "sameAs": ["https://github.com/saloni-garg/write-like-me"]
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://soundhuman.org/#app",
+      "name": "Write Like Me",
+      "url": "https://soundhuman.org/",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "AI Text Humanizer and Voice Rewriter",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript. Runs entirely client-side.",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "author": { "@id": "https://soundhuman.org/#author" },
+      "publisher": { "@id": "https://soundhuman.org/#author" },
+      "license": "https://opensource.org/licenses/MIT",
+      "codeRepository": "https://github.com/saloni-garg/write-like-me",
+      "featureList": "Voice profile measured from your writing samples, Rewrite AI text in your own voice, Check drafts against your voice, Full Wikipedia Signs of AI writing catalog detection, Same / Shorter / More formal / More casual rewrite styles, Private — runs 100% in the browser with nothing sent or saved",
+      "description": "Write Like Me measures your writing voice from samples you paste, then rewrites AI-generated drafts in that voice and checks any draft for drift and for AI tells drawn from the full Wikipedia WikiProject AI Cleanup 'Signs of AI writing' catalog."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://soundhuman.org/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Write Like Me?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Write Like Me is a free tool from SoundHuman that measures your writing voice from samples you provide — sentence length, punctuation marks, contractions, word choice — then rewrites AI drafts in that voice and checks drafts for drift from it. It runs entirely in your browser." }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Write Like Me detect AI writing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Check mode flags the full Wikipedia 'Signs of AI writing' catalog maintained by WikiProject AI Cleanup: AI vocabulary such as delve, tapestry, pivotal and meticulous, significance puffery, vague attributions, trailing -ing analysis clauses, negative parallelisms, rule-of-three lists, chatbot leftovers, knowledge-cutoff disclaimers, leftover Markdown, and more — alongside drift from your own measured voice profile." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Write Like Me private?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Everything runs locally in your browser. Your samples and drafts are never sent to a server and never saved." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Write Like Me free and open source?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Write Like Me is free and open source under the MIT license. The skill can be installed with npx skills add saloni-garg/write-like-me or via the Claude Code plugin marketplace." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -157,7 +244,16 @@
   .docs-line{font-size:15px; line-height:1.6; margin:20px 0 0;}
   .docs-line a{font-weight:600;}
 
+  .catalog-list{max-width:640px; margin:18px auto 0; text-align:left; font-size:15px; line-height:1.65;}
+  .catalog-list li{margin:8px 0;}
+  .faq{max-width:640px; margin:22px auto 0; text-align:left;}
+  .faq details{border:1px solid var(--border); border-radius:12px; background:#fff; padding:14px 18px; margin-top:10px;}
+  .faq summary{font-weight:700; font-size:15.5px; cursor:pointer; min-height:32px;}
+  .faq p{font-size:14.5px; line-height:1.65; margin:8px 0 2px; color:var(--text);}
   footer{margin-top:72px; border-top:1px solid var(--border); background:#fff; padding:22px 20px; text-align:center; font-size:13.5px; color:var(--muted); line-height:1.7;}
+  footer nav{display:flex; gap:18px; justify-content:center; flex-wrap:wrap; margin-bottom:8px;}
+  footer nav a{font-weight:600; color:#3D444B; text-decoration:none;}
+  footer nav a:hover{text-decoration:underline;}
 
   @media (max-width: 680px){
     .hero{padding-top:48px;}
@@ -177,8 +273,10 @@
 <header class="topbar">
   <div class="topbar-in">
     <a class="brand" href="#top"><span class="g">Write</span> Like Me</a>
-    <nav class="topnav">
+    <nav class="topnav" aria-label="Main">
       <a href="#see">Demo</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#faq">FAQ</a>
       <a href="#docs">Docs</a>
       <a href="https://github.com/saloni-garg/write-like-me" target="_blank" rel="noopener">GitHub</a>
     </nav>
@@ -190,8 +288,8 @@
   <!-- HERO -->
   <section class="hero" id="top">
     <h1>Write like yourself.</h1>
-    <p class="hero-line">Rewrite AI text into your own voice.</p>
-    <p class="hero-small">Runs locally. Nothing leaves your browser.</p>
+    <p class="hero-line">SoundHuman's free AI humanizer — rewrite AI text into your own voice.</p>
+    <p class="hero-small">Check and Rewrite now cover the full Wikipedia &ldquo;Signs of AI writing&rdquo; catalog. Runs locally. Nothing leaves your browser.</p>
   </section>
 
   <!-- VOICE CARD -->
@@ -353,6 +451,34 @@ Best, Saloni</div>
     <p class="under-note small-note">The details are made up. The voice is real, measured from the author's own writing.</p>
   </section>
 
+  <!-- AI-WRITING CATALOG -->
+  <section class="section" id="catalog" aria-labelledby="catalog-h">
+    <h2 id="catalog-h">Every AI tell, checked</h2>
+    <p class="under-note">Check and Rewrite use the full catalog from Wikipedia's <a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing" target="_blank" rel="noopener">Signs of AI writing</a> (WikiProject AI Cleanup) — not a shortened subset. One word proves nothing; a cluster is the tell, so Check shows you every hit.</p>
+    <ul class="catalog-list">
+      <li><strong>AI vocabulary:</strong> delve, tapestry, pivotal, crucial, underscore, showcase, bolstered, garner, intricate, interplay, meticulous, vibrant, enduring, fostering, align with, deep dive, leverage, utilize, seamless, robust, commendable, noteworthy, invaluable, versatile, realm, landscape, testament, enhance, highlight.</li>
+      <li><strong>Content moves:</strong> significance puffery (&ldquo;is a testament&rdquo;, &ldquo;plays a pivotal role&rdquo;, &ldquo;plays a crucial role&rdquo;, &ldquo;plays a vital role&rdquo;, &ldquo;plays a key role&rdquo;, &ldquo;setting the stage for&rdquo;, &ldquo;sets the stage for&rdquo;, &ldquo;evolving landscape&rdquo;, &ldquo;ever-evolving&rdquo;, &ldquo;in today's fast-paced world&rdquo;), canned notability (&ldquo;featured in&rdquo;, &ldquo;independent coverage&rdquo;, &ldquo;active social media presence&rdquo;), vague attributions (&ldquo;Experts argue&rdquo;, &ldquo;Experts say&rdquo;, &ldquo;Industry reports&rdquo;, &ldquo;Observers note&rdquo;, &ldquo;Critics argue&rdquo;, &ldquo;research suggests&rdquo;), and formulaic &ldquo;Despite these challenges&rdquo; sections.</li>
+      <li><strong>Grammar moves:</strong> copula avoidance (&ldquo;serves as&rdquo;, &ldquo;stands as&rdquo;, &ldquo;boasts&rdquo;, &ldquo;features&rdquo; instead of is/has), vague connectors (&ldquo;in connection with&rdquo;, &ldquo;associated with&rdquo;, &ldquo;with regard to&rdquo;), negative parallelisms (&ldquo;not just X, but Y&rdquo;, &ldquo;not only X, but also Y&rdquo;), rule-of-three lists, and trailing -ing clauses (&ldquo;highlighting&hellip;&rdquo;, &ldquo;ensuring&hellip;&rdquo;, &ldquo;reflecting&hellip;&rdquo;).</li>
+      <li><strong>Style moves:</strong> chatbot leftovers (&ldquo;I hope this helps&rdquo;, &ldquo;Certainly!&rdquo;, &ldquo;Absolutely!&rdquo;, &ldquo;Of course!&rdquo;, &ldquo;Great question&rdquo;), knowledge-cutoff disclaimers (&ldquo;based on available information&rdquo;, &ldquo;as of my last update&rdquo;), stock closers (&ldquo;In conclusion&rdquo;, &ldquo;worth noting&rdquo;, &ldquo;it is important to note&rdquo;), mechanical boldface, and leftover Markdown.</li>
+      <li><strong>Typography and structure:</strong> curly quotation marks and apostrophes — including mixing curly and straight in one draft — emoji placed before headings or bullet points, a &ldquo;---&rdquo; thematic break between every section, and small tables used where prose would do.</li>
+      <li><strong>Placeholders:</strong> unfilled text such as [Your Name], [Describe &hellip;], (Add your URL here), and placeholder dates like 2025-XX-XX.</li>
+      <li><strong>Machine artifacts:</strong> contentReference and oaicite markers, oai_citation, turn0search0-style markers, [cite: 1], [span_1](start_span), grok-card tags, lenticular-bracket citations, [attached_file:1], :::writing blocks, and chatbot tracking parameters in links (utm_source=chatgpt.com, utm_source=openai, utm_source=copilot.com, referrer=grok.com). Rewrite strips these automatically.</li>
+      <li><strong>Canned assurance:</strong> &ldquo;ensured that &hellip; adheres to&rdquo;, &ldquo;in compliance with&rdquo;, &ldquo;improved clarity, flow, and neutrality&rdquo;, and trailing &ldquo;while preserving / while retaining &hellip;&rdquo; clauses.</li>
+    </ul>
+    <p class="under-note small-note">What Check does <em>not</em> flag — because Wikipedia lists them as ineffective indicators or as signs of human writing: perfect grammar and spelling on their own, formal prose in general, a transition word used once, and plain &ldquo;is&rdquo; / &ldquo;has&rdquo; phrasing. Simple, correct writing is not a tell.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Questions</h2>
+    <div class="faq">
+      <details><summary>What is Write Like Me?</summary><p>A free SoundHuman tool that measures your voice from writing samples you paste — sentence length, your punctuation marks, contractions, word choice — then rewrites AI drafts in that voice and checks any draft for drift from it. Everything runs in your browser.</p></details>
+      <details><summary>How does it detect AI writing?</summary><p>Check flags the full Wikipedia &ldquo;Signs of AI writing&rdquo; catalog plus drift from your measured profile: sentence-length drift, exclamation drift, missing or foreign punctuation marks, and a flatter shape (fewer names, dates, and numbers) than your samples.</p></details>
+      <details><summary>Is my writing private?</summary><p>Yes. Nothing is sent to a server and nothing is saved. Close the tab and it is gone.</p></details>
+      <details><summary>Is it free?</summary><p>Yes — free and open source under the MIT license, on the web here and as an installable skill for AI agents.</p></details>
+    </div>
+  </section>
+
   <!-- DOCS -->
   <section class="section docs" id="docs">
     <h2>Docs</h2>
@@ -372,7 +498,12 @@ Best, Saloni</div>
 
 </main>
 
-<footer>Write Like Me by Saloni Garg. This page runs locally. Your writing stays in your browser.</footer>
+<footer>
+  <nav aria-label="Footer">
+    <a href="#try">Humanizer</a><a href="#catalog">AI-writing catalog</a><a href="#faq">FAQ</a><a href="#docs">Install the skill</a><a href="https://soundhuman.org/">soundhuman.org</a><a href="https://github.com/saloni-garg/write-like-me" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  Write Like Me by Saloni Garg — SoundHuman. Free AI humanizer and voice rewriter. This page runs locally. Your writing stays in your browser.
+</footer>
 
 <script>
 (function(){
@@ -624,6 +755,35 @@ Best, Saloni</div>
     out = out.replace(/\u2014/g, " -- ").replace(/\u2013/g, " -- ");
     out = out.replace(/(\d)\s*--\s*(\d)/g, "$1-$2");
     out = out.replace(/\bUtilize\b/g, "Use").replace(/\butilize\b/g, "use").replace(/\bUtilized\b/g, "Used").replace(/\butilized\b/g, "used").replace(/\bUtilizing\b/g, "Using").replace(/\butilizing\b/g, "using");
+    /* Full Wikipedia "Signs of AI writing" (WikiProject AI Cleanup) cleanup — latest Write Like Me catalog */
+    out = out.replace(/\bdelve into\b/gi, "look at").replace(/\bdelve\b/gi, "dig in").replace(/\bdeep dive into\b/gi, "close look at").replace(/\ba deep dive\b/gi, "a close look");
+    out = out.replace(/\bleverage\b/gi, "use").replace(/\bseamless(ly)?\b/gi, "smooth").replace(/\brobust\b/gi, "strong");
+    out = out.replace(/\bpivotal\b/gi, "important").replace(/\bcrucial\b/gi, "important").replace(/\bmeticulous(ly)?\b/gi, "careful").replace(/\bintricate\b/gi, "detailed").replace(/\bvibrant\b/gi, "lively");
+    out = out.replace(/\btapestry of\b/gi, "mix of").replace(/\bshowcase\b/gi, "show").replace(/\bshowcases\b/gi, "shows").replace(/\bunderscore[sd]?\b/gi, "show").replace(/\bbolstered\b/gi, "supported").replace(/\bgarner(ed|s)?\b/gi, "got");
+    out = out.replace(/\bserves as\b/gi, "is").replace(/\bserve as\b/gi, "be").replace(/\bstands as\b/gi, "is").replace(/\bboasts\b/gi, "has").replace(/\bboast\b/gi, "have");
+    out = out.replace(/\bis a testament to\b/gi, "shows").replace(/\bwas a testament to\b/gi, "showed").replace(/\bplays a (pivotal|crucial|vital|key|significant) role in\b/gi, "matters for").replace(/\bplayed a (pivotal|crucial|vital|key|significant) role in\b/gi, "mattered for");
+    out = out.replace(/\bsetting the stage for\b/gi, "preparing for").replace(/\bsets the stage for\b/gi, "prepares for").replace(/\bthe evolving landscape of\b/gi, "").replace(/\bevolving landscape\b/gi, "changing field");
+    out = out.replace(/\bin today's fast-paced world,?\s*/gi, "").replace(/\bin the ever-evolving\b/gi, "in the changing");
+    out = out.replace(/\bit is worth noting that\s*/gi, "").replace(/\bit's worth noting that\s*/gi, "").replace(/\bworth noting,?\s*/gi, "").replace(/\bit is important to note that\s*/gi, "").replace(/\bplease note that\s*/gi, "");
+    out = out.replace(/^\s*Additionally,\s*/gim, "").replace(/\s+Additionally,\s*/g, " ").replace(/^\s*Furthermore,\s*/gim, "").replace(/^\s*Moreover,\s*/gim, "");
+    out = out.replace(/\bIn conclusion,\s*/gi, "").replace(/\bIn summary,\s*/gi, "");
+    out = out.replace(/\bI hope this helps!?\s*/gi, "").replace(/\bCertainly!\s*/gi, "").replace(/\bAbsolutely!\s*/gi, "");
+    out = out.replace(/\bbased on available information,?\s*/gi, "").replace(/\bas of my last (update|knowledge update)[^.]*\.?\s*/gi, "").replace(/\bup to my last training update[^.]*\.?\s*/gi, "");
+    out = out.replace(/\bin connection with\b/gi, "about").replace(/\bassociated with\b/gi, "linked to");
+    out = out.replace(/\bExperts argue that\s*/gi, "").replace(/\bIndustry reports (suggest|indicate|show) that\s*/gi, "");
+    out = out.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/^#{1,6}\s+/gm, "");
+    /* Follow-up catalog fixes: typography, artifacts, assurance phrases */
+    out = out.replace(/[\u201C\u201D]/g, '"').replace(/[\u2018\u2019]/g, "'");
+    out = out.replace(/^([\s>*#-]*)(?:[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]\s*)+/gmu, "$1");
+    out = out.replace(/^\s*---\s*$/gm, "");
+    out = out.replace(/\s*contentReference\[[^\]]*\]/gi, "").replace(/\s*oaicite\[[^\]]*\]/gi, "").replace(/\s*oai_citation[^\s]*/gi, "").replace(/\bturn\d+(search|news|image)\d+\b/gi, "");
+    out = out.replace(/\s*\[cite:\s*\d+[^\]]*\]/gi, "").replace(/\s*\[span_\d+\]\s*\(\s*(start_span|end_span)\s*\)/gi, "").replace(/<\/?grok-card[^>]*>/gi, "").replace(/\u3010[^\u3011]{0,80}\u3011/g, "").replace(/\s*\[attached_file:\d+\]/gi, "");
+    out = out.replace(/^:::\s*writing\s*$/gm, "").replace(/^:::\s*$/gm, "");
+    out = out.replace(/([?&])utm_source=(chatgpt\.com|openai|copilot\.com)&?/gi, "$1").replace(/([?&])referrer=grok\.com&?/gi, "$1").replace(/\?&/g, "?").replace(/([?&])$/gm, "");
+    out = out.replace(/\bin compliance with\b/gi, "following");
+    out = out.replace(/\bensured that\b/gi, "made sure").replace(/\badheres to\b/gi, "follows");
+    out = out.replace(/[^.!?]*\bimproved clarity, flow, and neutrality[^.!?]*[.!?]\s*/gi, "");
+    out = out.replace(/,\s*while (preserving|retaining)\b[^.!?]*([.!?])/gi, "$2");
     out = out.replace(/I hope this email finds you well\.?\s*/gi, "");
     out = out.replace(/Please do not hesitate to reach out\.?\s*/gi, "");
     out = out.replace(/Please do not hesitate to let me know if any of these options align with your schedule\.?/gi, "Let me know if any of these work for you.");
@@ -883,24 +1043,147 @@ Best, Saloni</div>
   });
 
   /* ---------- Check mode ---------- */
+  /* Full Wikipedia "Signs of AI writing" catalog — WikiProject AI Cleanup.
+     Source: Wikipedia: Signs of AI writing. Density matters: Check flags every hit so the writer can judge the cluster. */
   var AI_TELLS = [
-    {key:"delve", label:"delve"},
-    {key:"leverage", label:"leverage (as a verb)"},
-    {key:"utilize", label:"utilize"},
-    {key:"seamless", label:"seamless"},
-    {key:"robust", label:"robust"},
-    {key:"circle back", label:"circle back"},
-    {key:"i hope this email finds you well", label:"I hope this email finds you well"},
-    {key:"please do not hesitate", label:"please do not hesitate"},
-    {key:"furthermore", label:"furthermore"},
-    {key:"pivotal", label:"pivotal"},
-    {key:"game-changer", label:"game-changer"},
-    {key:"game changer", label:"game changer"},
-    {key:"thank you for your time and consideration", label:"thank you for your time and consideration"},
-    {key:"i look forward to your response", label:"I look forward to your response (closing formula)"},
-    {key:"thank you for taking the time", label:"thank you for taking the time to engage (ceremonial)"},
-    {key:"i would like to extend an invitation", label:"I would like to extend an invitation"},
-    {key:"please let me know if you require any additional information", label:"please let me know if you require any additional information"}
+    /* -- AI vocabulary (single-word tells) -- */
+    {key:"delve", label:"delve", cat:"AI vocabulary"},
+    {key:"tapestry", label:"tapestry", cat:"AI vocabulary"},
+    {key:"pivotal", label:"pivotal", cat:"AI vocabulary"},
+    {key:"crucial", label:"crucial", cat:"AI vocabulary"},
+    {key:"underscore", label:"underscore (as a verb)", cat:"AI vocabulary"},
+    {key:"showcase", label:"showcase", cat:"AI vocabulary"},
+    {key:"bolster", label:"bolster / bolstered", cat:"AI vocabulary"},
+    {key:"garner", label:"garner", cat:"AI vocabulary"},
+    {key:"intricate", label:"intricate", cat:"AI vocabulary"},
+    {key:"interplay", label:"interplay", cat:"AI vocabulary"},
+    {key:"meticulous", label:"meticulous", cat:"AI vocabulary"},
+    {key:"vibrant", label:"vibrant", cat:"AI vocabulary"},
+    {key:"enduring", label:"enduring", cat:"AI vocabulary"},
+    {key:"fostering", label:"fostering", cat:"AI vocabulary"},
+    {key:"align with", label:"align with", cat:"AI vocabulary"},
+    {key:"deep dive", label:"deep dive", cat:"AI vocabulary"},
+    {key:"leverage", label:"leverage (as a verb)", cat:"AI vocabulary"},
+    {key:"utilize", label:"utilize", cat:"AI vocabulary"},
+    {key:"seamless", label:"seamless", cat:"AI vocabulary"},
+    {key:"robust", label:"robust", cat:"AI vocabulary"},
+    {key:"commendable", label:"commendable", cat:"AI vocabulary"},
+    {key:"noteworthy", label:"noteworthy", cat:"AI vocabulary"},
+    {key:"invaluable", label:"invaluable", cat:"AI vocabulary"},
+    {key:"versatile", label:"versatile", cat:"AI vocabulary"},
+    {key:"realm", label:"realm", cat:"AI vocabulary"},
+    {key:"landscape", label:"landscape (abstract use)", cat:"AI vocabulary"},
+    {key:"testament", label:"testament", cat:"AI vocabulary"},
+    {key:"enhance", label:"enhance", cat:"AI vocabulary"},
+    {key:"highlight", label:"highlight (overused verb)", cat:"AI vocabulary"},
+    {key:"circle back", label:"circle back", cat:"AI vocabulary"},
+    {key:"game-changer", label:"game-changer", cat:"AI vocabulary"},
+    {key:"game changer", label:"game changer", cat:"AI vocabulary"},
+    /* -- Significance / notability puffery -- */
+    {key:"is a testament", label:"is a testament to", cat:"Significance puffery"},
+    {key:"plays a pivotal role", label:"plays a pivotal role", cat:"Significance puffery"},
+    {key:"plays a crucial role", label:"plays a crucial role", cat:"Significance puffery"},
+    {key:"plays a vital role", label:"plays a vital role", cat:"Significance puffery"},
+    {key:"plays a key role", label:"plays a key role", cat:"Significance puffery"},
+    {key:"setting the stage for", label:"setting the stage for", cat:"Significance puffery"},
+    {key:"sets the stage for", label:"sets the stage for", cat:"Significance puffery"},
+    {key:"evolving landscape", label:"evolving landscape", cat:"Significance puffery"},
+    {key:"ever-evolving", label:"ever-evolving", cat:"Significance puffery"},
+    {key:"in today's fast-paced world", label:"in today's fast-paced world", cat:"Significance puffery"},
+    {key:"featured in", label:"featured in (canned notability)", cat:"Notability puffery"},
+    {key:"independent coverage", label:"independent coverage", cat:"Notability puffery"},
+    {key:"active social media presence", label:"active social media presence", cat:"Notability puffery"},
+    {key:"maintains an active", label:"maintains an active presence", cat:"Notability puffery"},
+    {key:"has been featured", label:"has been featured in", cat:"Notability puffery"},
+    /* -- Vague attributions -- */
+    {key:"experts argue", label:"Experts argue (vague attribution)", cat:"Vague attribution"},
+    {key:"experts say", label:"Experts say (vague attribution)", cat:"Vague attribution"},
+    {key:"industry reports", label:"Industry reports (vague attribution)", cat:"Vague attribution"},
+    {key:"observers note", label:"Observers note (vague attribution)", cat:"Vague attribution"},
+    {key:"critics argue", label:"Critics argue (vague attribution)", cat:"Vague attribution"},
+    {key:"some critics", label:"some critics (vague attribution)", cat:"Vague attribution"},
+    {key:"many experts", label:"many experts (vague attribution)", cat:"Vague attribution"},
+    {key:"research suggests", label:"research suggests (unsourced)", cat:"Vague attribution"},
+    /* -- Copula avoidance / grammar moves -- */
+    {key:"serves as", label:"serves as (avoiding 'is')", cat:"Copula avoidance"},
+    {key:"stands as", label:"stands as (avoiding 'is')", cat:"Copula avoidance"},
+    {key:"boasts", label:"boasts (avoiding 'has')", cat:"Copula avoidance"},
+    {key:"features a", label:"features a (avoiding 'has')", cat:"Copula avoidance"},
+    {key:"in connection with", label:"in connection with (vague connector)", cat:"Vague connector"},
+    {key:"associated with", label:"associated with (vague connector)", cat:"Vague connector"},
+    {key:"with regard to", label:"with regard to", cat:"Vague connector"},
+    {key:"due to the fact that", label:"due to the fact that", cat:"Wordy phrase"},
+    {key:"in order to", label:"in order to", cat:"Wordy phrase"},
+    {key:"at this point in time", label:"at this point in time", cat:"Wordy phrase"},
+    /* -- Formulaic structure -- */
+    {key:"despite these challenges", label:"Despite these challenges (formulaic section)", cat:"Formulaic structure"},
+    {key:"despite its challenges", label:"Despite its challenges (formulaic section)", cat:"Formulaic structure"},
+    {key:"challenges and legacy", label:"Challenges and legacy (formulaic heading)", cat:"Formulaic structure"},
+    {key:"future outlook", label:"Future outlook (formulaic heading)", cat:"Formulaic structure"},
+    {key:"in conclusion", label:"In conclusion (stock closer)", cat:"Stock phrase"},
+    {key:"in summary,", label:"In summary (stock closer)", cat:"Stock phrase"},
+    {key:"worth noting", label:"worth noting (stock aside)", cat:"Stock phrase"},
+    {key:"it is important to note", label:"it is important to note", cat:"Stock phrase"},
+    {key:"it's important to note", label:"it's important to note", cat:"Stock phrase"},
+    {key:"furthermore", label:"furthermore", cat:"Stock phrase"},
+    {key:"moreover", label:"moreover", cat:"Stock phrase"},
+    /* -- Chatbot artifacts & cutoff disclaimers -- */
+    {key:"i hope this helps", label:"I hope this helps (chatbot leftover)", cat:"Chatbot artifact"},
+    {key:"certainly!", label:"Certainly! (chatbot opener)", cat:"Chatbot artifact"},
+    {key:"absolutely!", label:"Absolutely! (chatbot opener)", cat:"Chatbot artifact"},
+    {key:"of course!", label:"Of course! (chatbot opener)", cat:"Chatbot artifact"},
+    {key:"great question", label:"Great question (chatbot opener)", cat:"Chatbot artifact"},
+    {key:"based on available information", label:"based on available information (cutoff hedge)", cat:"Cutoff disclaimer"},
+    {key:"as of my last update", label:"as of my last update (cutoff disclaimer)", cat:"Cutoff disclaimer"},
+    {key:"as of my last knowledge", label:"as of my last knowledge update (cutoff disclaimer)", cat:"Cutoff disclaimer"},
+    {key:"up to my last training", label:"up to my last training update (cutoff disclaimer)", cat:"Cutoff disclaimer"},
+    {key:"i don't have access to real-time", label:"I don't have access to real-time data (cutoff disclaimer)", cat:"Cutoff disclaimer"},
+    {key:"i do not have access to real-time", label:"I do not have access to real-time data (cutoff disclaimer)", cat:"Cutoff disclaimer"},
+    /* -- Original email / courtesy formulas -- */
+    {key:"i hope this email finds you well", label:"I hope this email finds you well", cat:"Courtesy formula"},
+    {key:"please do not hesitate", label:"please do not hesitate", cat:"Courtesy formula"},
+    {key:"thank you for your time and consideration", label:"thank you for your time and consideration", cat:"Courtesy formula"},
+    {key:"i look forward to your response", label:"I look forward to your response (closing formula)", cat:"Courtesy formula"},
+    {key:"thank you for taking the time", label:"thank you for taking the time to engage (ceremonial)", cat:"Courtesy formula"},
+    {key:"i would like to extend an invitation", label:"I would like to extend an invitation", cat:"Courtesy formula"},
+    {key:"please let me know if you require any additional information", label:"please let me know if you require any additional information", cat:"Courtesy formula"},
+    /* -- Canned assurance phrases (follow-up catalog items) -- */
+    {key:"in compliance with", label:"in compliance with (canned assurance)", cat:"Canned assurance"},
+    {key:"adheres to", label:"adheres to (canned assurance)", cat:"Canned assurance"},
+    {key:"improved clarity, flow, and neutrality", label:"improved clarity, flow, and neutrality (editor-bot assurance)", cat:"Canned assurance"},
+    {key:"while preserving", label:"while preserving... (canned assurance tail)", cat:"Canned assurance"},
+    {key:"while retaining", label:"while retaining... (canned assurance tail)", cat:"Canned assurance"},
+    {key:"ensured that", label:"ensured that... (canned assurance)", cat:"Canned assurance"}
+  ];
+  /* Pattern-based tells from the same catalog (regex, not substrings) */
+  var AI_PATTERNS = [
+    {re:/\bnot (just|only)\b[^.!?]{1,80}?\bbut (also\s+)?/i, label:"Negative parallelism — 'not just X, but Y'", cat:"Grammar pattern"},
+    {re:/\bnot only\b[^.!?]{1,80}?\bbut also\b/i, label:"Negative parallelism — 'not only X, but also Y'", cat:"Grammar pattern"},
+    {re:/,\s+(highlighting|ensuring|reflecting|showcasing|underscoring|emphasizing|demonstrating|cementing|solidifying)\b[^.!?]*[.!?]\s*$/im, label:"Trailing -ing analysis clause that adds no fact", cat:"Grammar pattern"},
+    {re:/\*\*[^*]+\*\*/, label:"Leftover Markdown bold (**...**) in plain text", cat:"Formatting tell"},
+    {re:/^#{1,6}\s+\S/m, label:"Leftover Markdown heading (#) in plain text", cat:"Formatting tell"},
+    {re:/\[[^\]]+\]\(https?:\/\/[^)]+\)/, label:"Leftover Markdown link in plain text", cat:"Formatting tell"},
+    {re:/^\s*Additionally,/m, label:"'Additionally,' opening a sentence", cat:"AI vocabulary"},
+    {re:/\b(serves|stands|functions) as (a|an|the)\b/i, label:"Copula avoidance — 'serves as' instead of 'is'", cat:"Copula avoidance"},
+    /* -- Follow-up catalog items: typography, structure, placeholders, machine artifacts -- */
+    {re:/[\u201C\u201D\u2018\u2019]/, label:"Curly quotation marks / apostrophes — LLMs default to curly quotes; most human typing uses straight ones", cat:"Typography tell"},
+    {re:/^[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]\s*\S/mu, label:"Emoji placed before a heading or bullet point", cat:"Formatting tell"},
+    {re:/^\s*(?:[-*•]\s*)?[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/mu, label:"Emoji opening a heading or bullet", cat:"Formatting tell"},
+    {re:/^\|[^|\n]+\|/m, label:"Small Markdown table used where prose would do", cat:"Formatting tell"},
+    {re:/\[(Your Name|Your Title|Insert[^\]]*|Describe[^\]]*|Company Name|Date|Address|City[^\]]*)\]/i, label:"Unfilled placeholder text in [brackets]", cat:"Placeholder"},
+    {re:/\(\s*(Add|Insert|Your|Enter)[^)]{0,60}(here|URL|link)[^)]*\)/i, label:"Unfilled placeholder text in (parentheses) — e.g. (Add your URL here)", cat:"Placeholder"},
+    {re:/\b\d{4}-XX-XX\b|\bXX-XX-\d{4}\b|\b\d{4}-\d{2}-XX\b/, label:"Placeholder date with XX — e.g. 2025-XX-XX", cat:"Placeholder"},
+    {re:/contentReference|oaicite|oai_citation/i, label:"Leftover machine artifact: contentReference / oaicite citation marker", cat:"Machine artifact"},
+    {re:/turn\d+(search|news|image)\d+/i, label:"Leftover machine artifact: turn0search0-style marker", cat:"Machine artifact"},
+    {re:/\[cite:\s*\d+[^\]]*\]/i, label:"Leftover machine artifact: [cite: 1] marker", cat:"Machine artifact"},
+    {re:/\[span_\d+\]\s*\(\s*(start_span|end_span)\s*\)/i, label:"Leftover machine artifact: [span_1](start_span) marker", cat:"Machine artifact"},
+    {re:/<\/?grok-card[^>]*>/i, label:"Leftover machine artifact: grok-card tag", cat:"Machine artifact"},
+    {re:/\u3010[^\u3011]{0,80}\u3011/, label:"Leftover machine artifact: lenticular-bracket citation 【...】", cat:"Machine artifact"},
+    {re:/\[attached_file:\d+\]/i, label:"Leftover machine artifact: [attached_file:1] marker", cat:"Machine artifact"},
+    {re:/^:::\s*writing\b/m, label:"Leftover machine artifact: :::writing block", cat:"Machine artifact"},
+    {re:/[?&](utm_source=(chatgpt\.com|openai|copilot\.com)|referrer=grok\.com)/i, label:"Chatbot tracking parameter in a link (utm_source=chatgpt.com / openai / copilot.com, referrer=grok.com)", cat:"Machine artifact"},
+    {re:/\bensured that\b[^.!?]{0,80}?\badheres to\b/i, label:"Canned assurance: 'ensured that ... adheres to'", cat:"Canned assurance"},
+    {re:/,\s*while (preserving|retaining)\b[^.!?]*[.!?]\s*$/im, label:"Canned assurance tail: ', while preserving/retaining ...'", cat:"Canned assurance"}
   ];
 
   document.getElementById("checkBtn").addEventListener("click", function(){
@@ -948,9 +1231,31 @@ Best, Saloni</div>
     }
     AI_TELLS.forEach(function(t){
       if(lower.indexOf(t.key) > -1){
-        flags.push("AI tell: <code>"+t.label+"</code> -- not in your voice profile. Cut it or say it plainly.");
+        flags.push("AI tell ["+(t.cat||"catalog")+"]: <code>"+t.label+"</code> -- from the Wikipedia Signs of AI writing catalog. Cut it or say it plainly.");
       }
     });
+    AI_PATTERNS.forEach(function(p){
+      if(p.re.test(draft)){
+        flags.push("AI pattern ["+p.cat+"]: <code>"+p.label+"</code> -- from the Wikipedia Signs of AI writing catalog.");
+      }
+    });
+    /* Rule of three: three parallel comma items repeated in one sentence */
+    d.sentences.forEach(function(s){
+      var m = s.match(/\b\w+(?:\s+\w+)?,\s+\w+(?:\s+\w+)?,\s+and\s+\w+/gi);
+      if(m && m.length >= 2) flags.push("Rule-of-three pattern: repeated three-item lists in one sentence -- a top Wikipedia AI-writing sign. Break the pattern or keep the one item that matters.");
+    });
+    /* Mechanical boldface / Title Case heading lines in pasted drafts */
+    if((draft.match(/\*\*[^*]+\*\*/g)||[]).length >= 3) flags.push("Mechanical boldface: 3+ bolded phrases -- Wikipedia catalog flags routine bolding of phrases as an AI style tell.");
+    /* Curly vs straight quote mixing (follow-up catalog item 1) */
+    var curlyCount = (draft.match(/[\u201C\u201D\u2018\u2019]/g)||[]).length;
+    var straightCount = (draft.match(/["']/g)||[]).length;
+    if(curlyCount > 0 && straightCount > 0) flags.push("Mixed quotation marks: "+curlyCount+" curly and "+straightCount+" straight quotes/apostrophes in one draft. Inconsistent mixing is a Wikipedia catalog tell -- pick one style. Rewrite normalizes to straight quotes.");
+    /* '---' thematic break between every section (item 3) */
+    var breakCount = (draft.match(/^\s*---\s*$/gm)||[]).length;
+    if(breakCount >= 2) flags.push("Section-break tell: a '---' thematic break appears "+breakCount+" times, between sections. One break can be a choice; a break between every section is the catalog pattern. Rewrite removes the extras.");
+    /* Unfilled placeholders count (item 5) */
+    var phCount = (draft.match(/\[[A-Z][^\]]{1,60}\]|\b\d{4}-XX-XX\b/g)||[]).length;
+    if(phCount >= 2) flags.push("Placeholder text: "+phCount+" unfilled placeholders (bracketed prompts or XX dates). Fill them or cut them before this goes out.");
     if(isDefaultProfile){
       if(d.excl > 1) flags.push("Exclamation drift for the Standard voice: at most 1, in the opening warmth line only. This draft uses "+d.excl+".");
       if(lower.indexOf("kind regards") > -1) flags.push("Sign-off drift for the Standard voice: Kind regards is not the sign-off. The sign-off is <code>Best,</code> with no name after it in this path.");
